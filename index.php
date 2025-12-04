@@ -57,9 +57,10 @@
     <nav id="navmenu" class="navmenu">
       <ul>
         <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i>Home</a></li>
-        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
+        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>  
         <li><a href="#portfolio"><i class="bi bi-images navicon"></i> Portfolio</a></li>
         <li><a href="#services"><i class="bi bi-hdd-stack navicon"></i> Services</a></li>
+        
         
             </li>
             <ul>
@@ -78,6 +79,11 @@
                   <i class="bi bi-circle"></i><span>Paris</span>
                 </a>
               </li>
+              <li>
+               <a href="index.php?page=booking" class="<?php echo ($_GET['page'] ?? '') === 'booking' ? 'active': '';  ?>">
+                  <i class="bi bi-circle"></i><span>Booking</span>
+                </a>
+                </li>
           </ul>
           </ul>
 
@@ -113,6 +119,9 @@
                   case'London':
                     include 'Modules/London.php';
                     break;
+                    case'booking':
+                      include 'Modules/booking.php';
+                      break;
         }
       } 
 
@@ -706,6 +715,10 @@
       </div>
 
     </section><!-- /Portfolio Section -->
+
+    <!-- Booking Section --> 
+      
+      <!--/ Booking Section -->
 
     <!-- Services Section -->
     <section id="services" class="services section">
