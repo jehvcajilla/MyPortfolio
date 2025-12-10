@@ -84,6 +84,11 @@
                   <i class="bi bi-circle"></i><span>Booking</span>
                 </a>
                 </li>
+                <li>
+                <a href="index.php?page=list" class="<?php echo ($_GET['page'] ?? '') === 'list' ? 'active': '';  ?>">
+                  <i class="bi bi-circle"></i><span>List</span>
+                </a>
+              </li>
           </ul>
           </ul>
 
@@ -122,6 +127,9 @@
                     case'booking':
                       include 'Modules/booking.php';
                       break;
+                      case'list':
+                        include 'Modules/list.php';
+                        break;
         }
       } 
 

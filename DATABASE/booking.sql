@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Dec 04, 2025 at 03:44 PM
+-- Generation Time: Dec 10, 2025 at 04:24 PM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.0.30
 
@@ -46,7 +46,14 @@ CREATE TABLE `reservations` (
 --
 
 INSERT INTO `reservations` (`id`, `arrival_date`, `departure_date`, `total_guests`, `total_rooms`, `accommodation_type`, `additional_requirements`, `primary_guest_name`, `email_address`, `contact_number`, `created_at`) VALUES
-(1, '2025-12-11', '2025-12-18', 1, 1, '0', 'none', 'jehv', 'jehv@gmail.com', '12', '2025-12-04 06:43:02');
+(1, '2025-12-11', '2025-12-18', 1, 1, '0', 'none', 'jehv', 'jehv@gmail.com', '12', '2025-12-04 06:43:02'),
+(2, '2025-12-24', '2025-12-30', 2, 1, '0', 'one old lady and one grandchild', 'venkyle', 'venkyle@gmail.com', '12765356', '2025-12-10 06:20:26'),
+(3, '2026-01-10', '2026-01-15', 4, 2, '0', 'none', 'Jessel', 'jessel@gmail.com', '1236752', '2025-12-10 06:26:14'),
+(4, '2025-12-18', '2025-12-11', 1, 1, '0', 'extra bed', 'Brian', 'brian@gmail.com', '123456', '2025-12-10 06:33:14'),
+(5, '2025-12-18', '2025-12-11', 1, 1, '0', 'extra bed', 'Brian', 'brian@gmail.com', '123456', '2025-12-10 07:03:47'),
+(6, '2025-12-11', '2025-12-19', 4, 3, '0', '', 'Jan-ridge', 'jan-ridge@gmail.com', '12847635', '2025-12-10 07:12:26'),
+(7, '2025-12-30', '2025-12-22', 2, 1, '0', '', 'Trixy', 'trixy@gmail.com', '1237604986', '2025-12-10 07:13:02'),
+(8, '2025-12-31', '2026-01-09', 1, 1, '0', '', 'Kenji', 'kenji@gmail.com', '3879734', '2025-12-10 07:15:42');
 
 --
 -- Indexes for dumped tables
@@ -66,7 +73,7 @@ ALTER TABLE `reservations`
 -- AUTO_INCREMENT for table `reservations`
 --
 ALTER TABLE `reservations`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=9;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
